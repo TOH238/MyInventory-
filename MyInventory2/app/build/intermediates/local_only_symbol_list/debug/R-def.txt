@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+id btnDelete
+id btnEdit
+id etName
+id etPrice
+id etQty
+id fabAdd
+id recyclerView
+id toolbar
+id tvEmpty
+id tvName
+id tvPrice
+id tvQty
+layout activity_main
+layout dialog_product
+layout item_product
+string app_name
+style Theme.MyInventory
